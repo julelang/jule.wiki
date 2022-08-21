@@ -1,0 +1,17 @@
+Welcome to the wiki of the [Jule programming language](https://jule.dev)!
+
+## Contributing
+- This wiki is open to editing by any member of the community with a GitHub account.
+- Please open an issue to [Jule issue tracker](https://github.com/jule-lang/jule/issues) with the "wiki" prefix before adding a new page and explain why a new page should be opened.
+- Please open an issue before doing this as renaming any page can break external links.
+- Please make sure that the changes comply with the [Jule Code of Conduct](https://jule.dev/pages/code_of_conduct.html) before editing.
+
+## Getting Started with Jule
+- [The Jule Documentation Book](https://jule.dev/pages/docs.html?page=jule-lang) is the best place to start.
+- Go to [standard library documentations](https://jule.dev/pages/docs.html?page=stdlib) for meet to stdlib of Jule.
+
+## The Jule Community
+Some of the places you can find the Jule community online:
+- [Join Official Discord Server](https://discord.gg/Z6caSvTQeD)
+- [GitHub Discussions](https://github.com/jule-lang/jule/discussions)
+- [StackOverflow Tagged with Jule+JuleC](https://stackoverflow.com/questions/tagged/jule+julec)
