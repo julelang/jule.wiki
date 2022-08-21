@@ -12,7 +12,6 @@ Welcome to the wiki of the [Jule programming language](https://jule.dev)!
 
 ## The Jule Community
 Some of the places you can find the Jule community online:
-- [Join Official Discord Server](https://discord.gg/Z6caSvTQeD)
 - [GitHub Discussions](https://github.com/jule-lang/jule/discussions)
 - [StackOverflow Tagged with Jule+JuleC](https://stackoverflow.com/questions/tagged/jule+julec)
 
