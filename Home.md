@@ -1,8 +1,8 @@
-Welcome to the wiki of the [Jule programming language](https://jule.dev)!
+Welcome to the wiki of the [Jule Programming Language](https://jule.dev)!
 
 ## Contributing
 - This wiki is open to editing by any member of the community with a GitHub account.
-- Please open an issue to [Jule issue tracker](https://github.com/jule-lang/jule/issues) with the "wiki" prefix before adding a new page and explain why a new page should be opened.
+- Please open an issue to [Jule Issue Tracker](https://github.com/jule-lang/jule/issues) with the "wiki" prefix before adding a new page and explain why a new page should be opened.
 - Please open an issue before doing this as renaming any page can break external links.
 - Please make sure that the changes comply with the [Jule Code of Conduct](https://jule.dev/pages/code_of_conduct.html) before editing.
 
