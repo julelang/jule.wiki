@@ -11,7 +11,7 @@ Welcome to the wiki of the [Jule Programming Language](https://jule.dev)!
 - Go to [standard library documentations](https://jule.dev/pages/docs.html?page=stdlib) for meet to stdlib of Jule.
 
 ## The Jule Community
-Some of the places you can find the Jule community online:
+Some of the places you can find the Julenours online:
 - [GitHub Discussions](https://github.com/jule-lang/jule/discussions)
 - [StackOverflow Tagged with Jule+JuleC](https://stackoverflow.com/questions/tagged/jule+julec)
 
