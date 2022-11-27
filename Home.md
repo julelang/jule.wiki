@@ -19,3 +19,4 @@ Some of the places you can find the Julenours online:
 - Start by reading the [Contribution Guidelines](https://jule.dev/pages/contributing.html)
 - Use the [Jule Issue Tracker](https://github.com/jule-lang/jule/issues) for issues or proposals
 - Use the [Discussions](https://github.com/jule-lang/jule/discussions) for any question, proposals or something else.
+- Read the [Jule Security Policy](SECURITY.md) for security vulnerabilities or something like that.
