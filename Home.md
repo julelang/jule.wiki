@@ -7,8 +7,8 @@ Welcome to the wiki of the [Jule Programming Language](https://jule.dev)!
 - Please make sure that the changes comply with the [Jule Code of Conduct](https://jule.dev/pages/code_of_conduct.html) before editing.
 
 ## Getting Started with Jule
-- [The Jule Documentation Book](https://jule.dev/pages/docs.html?page=jule-lang) is the best place to start.
-- Go to [standard library documentations](https://jule.dev/pages/docs.html?page=stdlib) for meet to stdlib of Jule.
+- [The Jule Manual](https://jule.dev/pages/manual.html?page=jule-lang) is the best place to start.
+- [The Jule Standard Library Manual](https://jule.dev/pages/manual.html?page=stdlib) for meet to stdlib of Jule.
 
 ## The Jule Community
 Some of the places you can find the Julenours online:
