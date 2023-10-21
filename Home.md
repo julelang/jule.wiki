@@ -13,7 +13,7 @@ Welcome to the wiki of the [Jule Programming Language](https://jule.dev)!
 
 ## The Jule Community
 Some of the places you can find the Julenours online:
-- [Official Discord server of the Jule Community](https://discord.gg/CZhK7dyh9X)
+- [Official Discord server of the Jule Community](https://discord.gg/XNSUUDuGGQ)
 - [GitHub Discussions](https://github.com/julelang/jule/discussions)
 - [StackOverflow Tagged with Jule+JuleC](https://stackoverflow.com/questions/tagged/jule+julec)
 
