@@ -15,9 +15,8 @@ Welcome to the wiki of the [Jule Programming Language](https://jule.dev)!
 Some of the places you can find the Julenours online:
 - [Official Discord server of the Jule Community](https://discord.gg/XNSUUDuGGQ)
 - [GitHub Discussions](https://github.com/julelang/jule/discussions)
-- [StackOverflow Tagged with Jule+JuleC](https://stackoverflow.com/questions/tagged/jule+julec)
 
-## Contributing to JuleC
+## Contributing to Jule
 - Start by reading the [Contribution Guidelines](https://jule.dev/contribute)
 - Use the [Jule Issue Tracker](https://github.com/julelang/jule/issues) for issues or proposals
 - Use the [Discussions](https://github.com/julelang/jule/discussions) for any question, proposals or something else.
