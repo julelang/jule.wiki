@@ -8,7 +8,7 @@ Welcome to the wiki of the [Jule Programming Language](https://jule.dev)!
 
 ## Getting Started with Jule
 - [The Jule Manual](https://manual.jule.dev) is the best place to start.
-- [The Jule Standard Library Manual](https://manual.jule.dev/standard-library/) for meet to stdlib of Jule.
+- [The Jule Standard Library Manual](https://manual.jule.dev/std/) for meet to stdlib of Jule.
 - [The Awesome-Jule](https://github.com/julelang/awesome-jule) is the list of awesome Jule packages.
 
 ## The Jule Community
